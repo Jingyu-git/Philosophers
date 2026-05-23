@@ -70,4 +70,5 @@ void	start_threads(t_table *table, t_philo *philos);
 void	join_threads(t_table *table, t_philo *philos);
 int		check_death(t_table *table, t_philo *philo);
 int		check_meals(t_table *table);
+int		life_cycle(t_philo *philo);
 #endif
